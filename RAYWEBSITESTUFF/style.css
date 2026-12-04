@@ -52,33 +52,33 @@ h1, strong {
 
 h1 {
     font-size: 48px;
-    color: #e8355f;
+    color: #3a7bd5;
 }
 
 mark {
-    background: #e8355f;
+    background: #3a7bd5;
     color: white;
     padding: 0 6px;
 }
 
 /* links */
 a {
-    color: #e8355f;
+    color: #3a7bd5;
     text-decoration: none;
-    border-bottom: 2px dotted #e8355f;
+    border-bottom: 2px dotted #3a7bd5;
     transition: color 0.2s, background 0.2s;
 }
 
 a:hover {
     color: white;
-    background: #e8355f;
+    background: #3a7bd5;
 }
 
 /* images */
 img {
     width: 120px;
     border-radius: 50%;
-    border: 3px solid #e8355f;
+    border: 3px solid #3a7bd5;
     background: white;
     padding: 6px;
     /* little float up n down */
