@@ -1,0 +1,91 @@
+/* css for my whole site, every page links this */
+
+/* background */
+body {
+    /* just white */
+    background: white;
+}
+
+/* layout */
+body {
+    /* keep stuff in the middle */
+    max-width: 1040px;
+    margin: 0 auto;
+    padding: 40px 24px;
+    box-sizing: border-box;
+}
+
+/* canvas w some space + shadow */
+canvas {
+    display: block;
+    margin: 20px 0;
+    box-shadow: 0 6px 20px rgba(60, 40, 40, 0.15);
+}
+
+/* project folder box on home page */
+details {
+    background: white;
+    border: 2px solid #3c2828;
+    border-radius: 12px;
+    padding: 12px 20px;
+    margin: 20px 0;
+    max-width: 480px;
+}
+
+summary {
+    cursor: pointer;
+    font-weight: bold;
+}
+
+/* text */
+body {
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 18px;
+    line-height: 1.6;
+    color: #3c2828;
+}
+
+h1, strong {
+    font-family: "Courier New", Courier, monospace;
+    letter-spacing: 1px;
+}
+
+h1 {
+    font-size: 48px;
+    color: #e8355f;
+}
+
+mark {
+    background: #e8355f;
+    color: white;
+    padding: 0 6px;
+}
+
+/* links */
+a {
+    color: #e8355f;
+    text-decoration: none;
+    border-bottom: 2px dotted #e8355f;
+    transition: color 0.2s, background 0.2s;
+}
+
+a:hover {
+    color: white;
+    background: #e8355f;
+}
+
+/* images */
+img {
+    width: 120px;
+    border-radius: 50%;
+    border: 3px solid #e8355f;
+    background: white;
+    padding: 6px;
+    /* little float up n down */
+    animation: bob 3s ease-in-out infinite;
+}
+
+@keyframes bob {
+    0%, 100% { transform: translateY(0); }
+    50%      { transform: translateY(-8px); }
+}

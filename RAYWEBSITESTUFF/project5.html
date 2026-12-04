@@ -1,9 +1,31 @@
-<html>
-    <head>
-        optical illusion
-    </head>
-    <body>
-        <iframe src="https://openprocessing.org/sketch/3036458/embed/" width="400" height="400"></iframe>
+<!DOCTYPE html>
+<html lang='en'>
+<head>
+    <meta charset="UTF-8">
+    <title>optical illusion</title>
+    <!-- my css for every page -->
+    <link rel="stylesheet" href="style.css">
+    <!-- p5 v2 + ml5 for face tracking -->
+    <script src="https://cdn.jsdelivr.net/npm/p5@2.3.4/lib/p5.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/ml5@1.4.0/dist/ml5.min.js"></script>
+    <!-- my sketch -->
+    <script src="sketch5.js"></script>
+    <style>
+        /* full window, no edges no scrollbar */
+        body { margin: 0; max-width: none; padding: 0; overflow: hidden; background: black; }
+        canvas { display: block; margin: 0; box-shadow: none; }
+        /* title + back link stuck in the corner */
+        #corner { position: fixed; top: 10px; left: 10px; color: white; font-family: sans-serif; }
+        #corner a { color: white; }
+    </style>
+</head>
+<body>
+    <!-- canvas goes in here -->
+    <div id="sketch5"></div>
 
-    </body>
+    <div id="corner">
+        <strong>optical illusion</strong> — allow the camera, move your head. press F for fullscreen.<br/>
+        <a href="ray.html">back to ray SITE</a>
+    </div>
+</body>
 </html>
