@@ -1,9 +1,13 @@
 /* css for my whole site, every page links this */
+/* pink + dot matrix version. old blue one is saved in style-blue.css */
+
+/* skinny tall font */
+@import url('https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@300;700&display=swap');
 
 /* background */
 body {
-    /* just white */
-    background: white;
+    /* hot pink everywhere */
+    background: #ff5c93;
 }
 
 /* layout */
@@ -15,72 +19,94 @@ body {
     box-sizing: border-box;
 }
 
-/* canvas w some space + shadow */
+/* canvas w thin grey frame */
 canvas {
     display: block;
     margin: 20px 0;
-    box-shadow: 0 6px 20px rgba(60, 40, 40, 0.15);
+    border: 2px solid #d9d9d9;
 }
 
-/* project folder box on home page */
+/* project folder = grey strip lines like a poster */
 details {
-    background: white;
-    border: 2px solid #3c2828;
-    border-radius: 12px;
-    padding: 12px 20px;
-    margin: 20px 0;
-    max-width: 480px;
+    border-top: 2px solid #d9d9d9;
+    border-bottom: 2px solid #d9d9d9;
+    padding: 10px 0;
+    margin: 24px 0;
 }
 
 summary {
     cursor: pointer;
-    font-weight: bold;
+    font-weight: 700;
+    color: white;
 }
 
 /* text */
 body {
-    font-family: Georgia, "Times New Roman", serif;
-    font-size: 18px;
-    line-height: 1.6;
-    color: #3c2828;
+    font-family: 'Barlow Condensed', 'Arial Narrow', sans-serif;
+    font-weight: 300;
+    font-size: 22px;
+    line-height: 1.4;
+    letter-spacing: 0.5px;
+    text-transform: uppercase;
+    color: #e6e6e6;
 }
 
 h1, strong {
-    font-family: "Courier New", Courier, monospace;
-    letter-spacing: 1px;
+    font-weight: 700;
+    color: white;
 }
 
 h1 {
-    font-size: 48px;
-    color: #3a7bd5;
+    font-size: 64px;
+    line-height: 1;
+    margin: 20px 0;
 }
 
+/* highlight = just bold white */
 mark {
-    background: #3a7bd5;
+    background: none;
     color: white;
-    padding: 0 6px;
+    font-weight: 700;
+}
+
+/* the line under the big dots, bold + thin words mixed */
+.strip {
+    border-top: 2px solid #d9d9d9;
+    border-bottom: 2px solid #d9d9d9;
+    padding: 4px 0;
+    margin: 0 0 24px;
+    font-size: 26px;
 }
 
 /* links */
 a {
-    color: #3a7bd5;
+    color: white;
     text-decoration: none;
-    border-bottom: 2px dotted #3a7bd5;
+    border-bottom: 1px solid white;
     transition: color 0.2s, background 0.2s;
 }
 
 a:hover {
-    color: white;
-    background: #3a7bd5;
+    color: #ff5c93;
+    background: #d9d9d9;
+}
+
+/* stars between links */
+.star {
+    color: #d9d9d9;
+    margin: 0 6px;
+}
+
+/* big dot letters canvas (p5 sketch in dots.js), no frame on this one */
+#dots canvas {
+    border: none;
+    margin: 20px 0 8px;
 }
 
 /* images */
 img {
     width: 120px;
-    border-radius: 50%;
-    border: 3px solid #3a7bd5;
-    background: white;
-    padding: 6px;
+    border: 2px solid #d9d9d9;
     /* little float up n down */
     animation: bob 3s ease-in-out infinite;
 }

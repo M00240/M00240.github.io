@@ -6,7 +6,7 @@
     <!-- my css for every page -->
     <link rel="stylesheet" href="style.css">
     <!-- p5 v2 bc thats what i wrote it in -->
-    <script src="https://cdn.jsdelivr.net/npm/p5@2.3.4/lib/p5.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/p5@2.3.4/lib/p5.min.js"></script>
     <!-- my ig data (json turned into js so it loads offline too) -->
     <script src="followers-data.js"></script>
     <script src="following-data.js"></script>
@@ -15,9 +15,9 @@
     <style>
         /* full window, no edges no scrollbar */
         body { margin: 0; max-width: none; padding: 0; overflow: hidden; background: white; }
-        canvas { display: block; margin: 0; box-shadow: none; }
+        canvas { display: block; margin: 0; box-shadow: none; border: none; }
         /* title + back link stuck in the corner */
-        #corner { position: fixed; top: 10px; left: 10px; font-family: sans-serif; background: white; padding: 4px 6px; }
+        #corner { position: fixed; top: 10px; left: 10px; background: #ff5c93; padding: 4px 8px; }
     </style>
 </head>
 <body>
